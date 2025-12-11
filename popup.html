@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work Log Voice Assistant</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 Work Log Voice Assistant</h1>
+            <p class="subtitle">Speak your work log effortlessly</p>
+        </header>
+
+        <div class="controls">
+            <button id="recordBtn" class="record-btn">
+                <span class="icon">🎤</span>
+                <span class="text">Start Recording</span>
+            </button>
+            <div class="status" id="status">Ready to record</div>
+        </div>
+
+        <div class="options">
+            <label class="option-item">
+                <input type="checkbox" id="autoCapitalize" checked>
+                <span>Auto-capitalize sentences</span>
+            </label>
+            <label class="option-item">
+                <input type="checkbox" id="addTimestamp" checked>
+                <span>Add timestamp</span>
+            </label>
+            <label class="option-item">
+                <input type="checkbox" id="addBullets" checked>
+                <span>Format as bullet points</span>
+            </label>
+        </div>
+
+        <div class="text-container" id="textContainer">
+            <div class="placeholder" id="placeholder">
+                Your transcribed work log will appear here...
+                <br><br>
+                <small>💡 Tips: Speak clearly, say "new line" for breaks, "period" for punctuation</small>
+            </div>
+            <div id="transcriptText" class="transcript-text"></div>
+        </div>
+
+        <div class="action-buttons">
+            <button id="copyBtn" class="action-btn copy-btn" disabled>
+                <span class="icon">📋</span>
+                <span>Copy Text</span>
+            </button>
+            <button id="clearBtn" class="action-btn clear-btn" disabled>
+                <span class="icon">🗑️</span>
+                <span>Clear</span>
+            </button>
+            <button id="saveBtn" class="action-btn save-btn" disabled>
+                <span class="icon">💾</span>
+                <span>Save to File</span>
+            </button>
+        </div>
+
+        <div class="stats" id="stats">
+            <span class="stat-item">Words: <strong id="wordCount">0</strong></span>
+            <span class="stat-item">Characters: <strong id="charCount">0</strong></span>
+        </div>
+
+        <div class="notification" id="notification"></div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
